@@ -1,6 +1,6 @@
 # Mirage Recruiting Hub — Local Sample
 
-This is the current fictional demo, packaged to run on your computer. It includes six fictional roles, 57 fictional candidates, the latest Mirage UI, candidate search, editable tasks and comments with @mentions, owners and due dates, My Work, metrics, checklist templates, intake imports, onsite agenda and printout previews, and settings/recovery.
+This is the current demo, packaged to run on your computer. It includes six fictional roles, 57 fictional candidates, the latest UI, candidate search, editable tasks and comments with @mentions, owners and due dates, My Work, metrics, checklist templates, intake imports, onsite agenda and printout previews, and settings/recovery.
 
 ## Install and open
 
@@ -35,8 +35,6 @@ All roles, candidates, counts, teammate identities, interviewer labels, comments
 Edits save only in this browser on this computer. Another person opening their copy gets separate data; changes are not shared. Different browsers and local ports also have separate saves. Clearing browser site data or selecting Reset Demo clears demo progress. You can use Settings & Recovery to export a demo backup before resetting.
 
 This copy does not update automatically when the real hub changes. It is not connected to the real hub, even if both are running. The real hub uses port 5173; this sample uses port 5174. The local address works only on the computer running the launcher. Sharing this ZIP lets another person run their own independent sample.
-
-Do not enter real candidate information, company secrets, passwords, or API keys. No credential entry is needed.
 
 ## Troubleshooting
 
